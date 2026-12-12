@@ -1,0 +1,16 @@
+# Dependabot: weekly dependency + security update PRs, grouped to minimize noise.
+# Part of the security-fortress program (Tier 2 — supply chain).
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      deps:
+        patterns: ["*"]
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
