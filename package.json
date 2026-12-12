@@ -12,26 +12,26 @@
     "security:check": "node scripts/security-check-webhook-secret.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.36.0",
+    "@anthropic-ai/sdk": "^1.18.0",
     "@types/nodemailer": "^8.0.0",
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
     "node-fetch": "^3.3.2",
-    "nodemailer": "^9.0.1",
-    "pg": "^8.12.0",
-    "redis": "^4.6.14"
+    "nodemailer": "^10.6.5",
+    "pg": "^8.23.1",
+    "redis": "^6.4.0"
   },
   "devDependencies": {
-    "@types/express": "^4.17.21",
-    "@types/node": "^20.14.0",
-    "@types/pg": "^8.11.6",
-    "@types/supertest": "^7.2.0",
-    "@vitest/coverage-v8": "^4.1.6",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "@types/supertest": "^7.2.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "esbuild": "^0.28.1",
-    "supertest": "^7.2.2",
-    "tsx": "^4.15.1",
-    "typescript": "^5.4.5",
-    "vitest": "^4.1.6"
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "esbuild": "^0.28.1"
