@@ -1,4 +1,4 @@
-# Greyline Helpdesk Bot
+# WhatsApp Helpdesk Agent
 
 A WhatsApp IT helpdesk agent built for Greyline Group's managed IT service. A user messages the bot, it resolves who they are and which devices they own, and a Claude tool-calling loop diagnoses the problem and fixes it on their machine through the Greyline endpoint monitor, or hands off to a human.
 
